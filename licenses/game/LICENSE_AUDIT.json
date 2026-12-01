@@ -1,0 +1,281 @@
+{
+  "schema": "npc-foundry/phase7-license-audit/v1",
+  "project_codename": "ledger",
+  "npc_core_external_rust_crates": [],
+  "dawnlike_audit": {
+    "original_file": "overworld/characters/character_generic.png",
+    "status": "REPLACED",
+    "reason": "Open RPG CREDITS.md cites DawnLike (DragonDePlatino) with URL N/A and no shipped DawnLike license file; replaced with a proper 73x163 character sprite sheet built from Kenney Tiny Dungeon tile_0096.png (CC0-1.0, verified from official kenney_tiny-dungeon.zip License.txt sha256 9f574a2f...)."
+  },
+  "prohibited_assets_present": false,
+  "gpl_lgpl_agpl_in_native_lib": false,
+  "weak_copyleft_flags": [],
+  "item_count": 24,
+  "items": [
+    {
+      "name": "Godot Engine",
+      "source_url": "https://github.com/godotengine/godot-builds/releases/tag/4.7.2-stable",
+      "pinned_version_or_commit": "4.7.2-stable (ed1daf0bf)",
+      "license_id": "MIT",
+      "license_file_path": "game/licenses/GODOT_4_7_2_LICENSE.txt",
+      "license_file_sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80",
+      "usage": "Game engine runtime and macOS export templates",
+      "attribution": "Godot Engine (c) Juan Linietsky, Ariel Manzur, and contributors (MIT License).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "godot-cpp",
+      "source_url": "https://github.com/godotengine/godot-cpp",
+      "pinned_version_or_commit": "c83a65144f01ad65b4fbbca76f1a4108d2fca1f2",
+      "license_id": "MIT",
+      "license_file_path": "third_party/godot-cpp/LICENSE.md",
+      "license_file_sha256": "26a5b210d90760156ce886267ce9df235787dcc6cebfd7ecd95ef5b6fdcc95bf",
+      "usage": "C++ GDExtension bindings statically linked into libnpc_foundry_gdext",
+      "attribution": "godot-cpp (c) Godot Engine contributors (MIT License).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "llama.cpp / ggml",
+      "source_url": "https://github.com/ggml-org/llama.cpp",
+      "pinned_version_or_commit": "tag b12823 (3ab385146cad1a374dadc40e042dcc50edceb046)",
+      "license_id": "MIT",
+      "license_file_path": "third_party/llama.cpp/LICENSE",
+      "license_file_sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+      "usage": "In-process Metal LLM inference and LoRA adapter runtime statically linked into libnpc_foundry_gdext",
+      "attribution": "llama.cpp / ggml (c) The ggml authors (MIT License).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "GDQuest Open RPG (forked code)",
+      "source_url": "https://github.com/gdquest-demos/godot-open-rpg",
+      "pinned_version_or_commit": "d59f2f71bc046ac53239a4e590861269e7100a36",
+      "license_id": "MIT",
+      "license_file_path": "game/LICENSE",
+      "license_file_sha256": "34592284a6ef4db8b906c9e1baccfc1c221317276ff5d1014667a553ded19e78",
+      "usage": "Town map, grid movement, camera, cutscenes, and UI scaffolding (146 combat files removed)",
+      "attribution": "Based on GDQuest Open RPG (MIT License).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "Dialogue Manager",
+      "source_url": "https://github.com/nathanhoad/godot_dialogue_manager",
+      "pinned_version_or_commit": "25ec764587e570150cc7d5909900c2c819a299ff",
+      "license_id": "MIT",
+      "license_file_path": "game/addons/dialogue_manager/LICENSE",
+      "license_file_sha256": "21c98fa971b5dd23754a5974901df83c83aaebc351c4f4db60e5615f0571ed8b",
+      "usage": "Runtime dialogue addon integrated in addons/dialogue_manager/",
+      "attribution": "Dialogue Manager (c) Nathan Hoad (MIT License).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "gdUnit4 (dev-only, excluded from export)",
+      "source_url": "https://github.com/godot-gdunit-labs/gdUnit4",
+      "pinned_version_or_commit": "2e4c574fa5fc989396e3e6444dfaeeb04c1a3d9d",
+      "license_id": "MIT",
+      "license_file_path": "game/addons/gdUnit4/LICENSE",
+      "license_file_sha256": "b87775063bcbcb0174fb752ea35f62f24ca145935e3c2b6e055263061eefc53d",
+      "usage": "Headless unit test framework in addons/gdUnit4/ (excluded from macOS export preset)",
+      "attribution": "gdUnit4 (c) Mike Schulze (MIT License), development/test only.",
+      "copyleft_flag": null
+    },
+    {
+      "name": "Dialogic (bundled in Open RPG)",
+      "source_url": "https://github.com/dialogic-godot/dialogic",
+      "pinned_version_or_commit": "2.0-Alpha-21 WIP (from Open RPG d59f2f71)",
+      "license_id": "MIT",
+      "license_file_path": "game/licenses/third_party/dialogic_LICENSE.txt",
+      "license_file_sha256": "940c176e43e3bd316b8b981df37fb5e0dbe81500a822e68dfdfb94772801f188",
+      "usage": "Dialogue/cutscene plugin shipped in Open RPG addons/dialogic/",
+      "attribution": "Dialogic (c) Emilio Coppola and contributors (MIT License).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "Roboto Fonts (Dialogic Example Assets)",
+      "source_url": "https://github.com/googlefonts/roboto",
+      "pinned_version_or_commit": "bundled in Open RPG d59f2f71",
+      "license_id": "Apache-2.0",
+      "license_file_path": "game/addons/dialogic/Example Assets/Fonts/LICENSE.txt",
+      "license_file_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "usage": "Roboto font files in addons/dialogic/Example Assets/Fonts/",
+      "attribution": "Roboto Font Family (Apache License 2.0).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "Dialogic Example Sound Effects (Tim Krief)",
+      "source_url": "https://github.com/dialogic-godot/dialogic",
+      "pinned_version_or_commit": "bundled in Open RPG d59f2f71",
+      "license_id": "MIT",
+      "license_file_path": "game/addons/dialogic/Example Assets/sound-effects/LICENSE.txt",
+      "license_file_sha256": "977908295af53ec78317e3387bb0cd017e03f2aef330fa5952955554a95a9d6f",
+      "usage": "UI typing SFX in addons/dialogic/Example Assets/sound-effects/",
+      "attribution": "Sound effects (c) 2020 Tim Krief (MIT License).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "Kenney Tiny Town",
+      "source_url": "https://kenney.nl/assets/tiny-town",
+      "pinned_version_or_commit": "1.1",
+      "license_id": "CC0-1.0",
+      "license_file_path": "game/licenses/third_party/kenney_tiny-town_License.txt",
+      "license_file_sha256": "c483c167cc3bdfe17c15f957ff847d409f64d81b410b28783636cf3b2b7814c5",
+      "usage": "Town overworld tilemap (overworld/maps/tilesets/town_tilemap.png)",
+      "attribution": "Kenney Tiny Town by Kenney (CC0 1.0 Universal; attribution optional).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "Kenney Tiny Dungeon",
+      "source_url": "https://kenney.nl/assets/tiny-dungeon",
+      "pinned_version_or_commit": "1.0",
+      "license_id": "CC0-1.0",
+      "license_file_path": "game/licenses/third_party/kenney_tiny-dungeon_License.txt",
+      "license_file_sha256": "9f574a2f1f636a3db8a0665ba90212f34e2b5e61ecb533d77c05237766374111",
+      "usage": "Dungeon tilemap (dungeon_tilemap.png), knight/smith/monk/thief/wizard/ghost sprites, AND replacement character_generic.png (from tile_0096.png)",
+      "attribution": "Kenney Tiny Dungeon by Kenney (CC0 1.0 Universal; attribution optional).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "Kenney Emotes Pack",
+      "source_url": "https://kenney.nl/assets/emotes-pack",
+      "pinned_version_or_commit": "1.0",
+      "license_id": "CC0-1.0",
+      "license_file_path": "game/licenses/third_party/kenney_emotes-pack_License.txt",
+      "license_file_sha256": "b57743037569a9f7b0c8ff3793a1dd7be5bbf42b14ccb382848539c5c67cb72a",
+      "usage": "Overworld emote bubbles in assets/gui/emotes/",
+      "attribution": "Kenney Emotes Pack by Kenney (CC0 1.0 Universal; attribution optional).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "Kenney Impact Sounds",
+      "source_url": "https://kenney.nl/assets/impact-sounds",
+      "pinned_version_or_commit": "1.0",
+      "license_id": "CC0-1.0",
+      "license_file_path": "game/licenses/third_party/kenney_impact-sounds_License.txt",
+      "license_file_sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "usage": "Wood impact SFX in assets/sfx/impactWood_*.ogg",
+      "attribution": "Kenney Impact Sounds by Kenney (CC0 1.0 Universal; attribution optional).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "Kenney Interface Sounds",
+      "source_url": "https://kenney.nl/assets/interface-sounds",
+      "pinned_version_or_commit": "1.0",
+      "license_id": "CC0-1.0",
+      "license_file_path": "game/licenses/third_party/kenney_interface-sounds_License.txt",
+      "license_file_sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9",
+      "usage": "UI confirmation/drop/error SFX in assets/sfx/",
+      "attribution": "Kenney Interface Sounds by Kenney (CC0 1.0 Universal; attribution optional).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "Kenney RPG Audio",
+      "source_url": "https://kenney.nl/assets/rpg-audio",
+      "pinned_version_or_commit": "1.0",
+      "license_id": "CC0-1.0",
+      "license_file_path": "game/licenses/third_party/kenney_rpg-audio_License.txt",
+      "license_file_sha256": "5735dfd72cb64cbbceda4ebc00c380c41ca680edb82ff153aa7c9ab97614c539",
+      "usage": "Door and chop SFX in assets/sfx/",
+      "attribution": "Kenney RPG Audio by Kenney (CC0 1.0 Universal; attribution optional).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "Kenney Fonts (Kenney Pixel)",
+      "source_url": "https://kenney.nl/assets/kenney-fonts",
+      "pinned_version_or_commit": "free",
+      "license_id": "CC0-1.0",
+      "license_file_path": "game/licenses/third_party/kenney_kenney-fonts_License.txt",
+      "license_file_sha256": "98402691e89c968502be5d2392c0de86bc787dd49f961fbb799e22c3bbb434e2",
+      "usage": "Pixel UI font in assets/gui/font/Kenney Pixel.ttf",
+      "attribution": "Kenney Fonts (Kenney Pixel) by Kenney (CC0 1.0 Universal; attribution optional).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "Adobe Source Code Pro",
+      "source_url": "https://github.com/adobe-fonts/source-code-pro",
+      "pinned_version_or_commit": "release (bundled SourceCodePro-Bold.ttf in Open RPG d59f2f71)",
+      "license_id": "OFL-1.1",
+      "license_file_path": "game/licenses/third_party/adobe_source_code_pro_LICENSE.md",
+      "license_file_sha256": "7c940e28a5388e9bba866cf0e408edda45fe0899ba98665b8f6ab31dc5e4b8ff",
+      "usage": "Monospace bold font in assets/gui/font/SourceCodePro-Bold.ttf",
+      "attribution": "Source Code Pro (c) Adobe Systems Incorporated (SIL Open Font License 1.1).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "Zane Little Music — The Fun Run (Day 3)",
+      "source_url": "https://opengameart.org/content/the-fun-run-day-3",
+      "pinned_version_or_commit": "bundled in Open RPG d59f2f71",
+      "license_id": "CC0-1.0",
+      "license_file_path": "game/licenses/third_party/the_fun_run_oga_cc0.html",
+      "license_file_sha256": "3fb5a6f408a2c77e8f898b9fb26dce815880ebb47c1866c834be7ce9da8e557a",
+      "usage": "Background music track (assets/music/the_fun_run.mp3); CC0 1.0 verified on OpenGameArt release page",
+      "attribution": "Zane Little Music — The Fun Run (Day 3) by Zane Little Music (CC0 1.0 Universal).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "Zane Little Music — Insect Factory",
+      "source_url": "https://opengameart.org/content/insect-factory-wii-style-music",
+      "pinned_version_or_commit": "bundled in Open RPG d59f2f71",
+      "license_id": "CC0-1.0",
+      "license_file_path": "game/licenses/third_party/insect_factory_oga_cc0.html",
+      "license_file_sha256": "9205f7b4293e3dae11f1b0068b8dbeeae37ef85f5d270798bf5d211883942763",
+      "usage": "Background music track (assets/music/Insect Factory.mp3); CC0 1.0 verified on OpenGameArt release page",
+      "attribution": "Zane Little Music — Insect Factory by Zane Little Music (CC0 1.0 Universal).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "Zane Little Music — Squashin' Bugs (Day 15)",
+      "source_url": "https://opengameart.org/content/squashin-bugs-day-15",
+      "pinned_version_or_commit": "bundled in Open RPG d59f2f71",
+      "license_id": "CC0-1.0",
+      "license_file_path": "game/licenses/third_party/squashin_bugs_oga_cc0.html",
+      "license_file_sha256": "e58e618ee05638bd90a2227374985e54516385e7eb9b3befe4320881a057c1bc",
+      "usage": "Background music track (assets/music/squashin_bugs_fixed.mp3); CC0 1.0 verified on OpenGameArt release page",
+      "attribution": "Zane Little Music — Squashin' Bugs (Day 15) by Zane Little Music (CC0 1.0 Universal).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "Ninja Adventure Asset Pack",
+      "source_url": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
+      "pinned_version_or_commit": "itch.io upload 16981275 \"Ninja Adventure - Asset Pack.zip\" dated 2026-03-29, zip sha256 95a06f4fdcfd1882f061a45ff313b7c905dbe2de1e8512b281d7937df62a7b15",
+      "license_id": "CC0-1.0",
+      "license_file_path": "licenses/third_party/ninja_adventure_LICENSE.txt (LICENSE.txt from inside the downloaded zip)",
+      "license_file_sha256": "9bc2cd77030dd73fd2497c5729556a11524fa04099d8351bc527fd4d4c31b916",
+      "usage": "Villager and player character sheets with four-direction walk cycles and portraits in assets/ledger/characters/ (Woman, OldMan3, Villager4, OldMan, Princess, Villager3, Boy); crop, seed, coin and goods icons and a sprout tile in assets/ledger/items/; 6 music tracks (Audio/Musics), 3 ambience sounds and 13 sound effects and jingles (Audio/Sounds, Audio/Jingles) in assets/ledger/audio/, each listed with its zip path and sha256 in assets/ledger/audio/SOURCES.json; pixel UI art (Ui/Dialog and Ui/Theme/Theme Wood: dialogue box, faceset frame, choice box, button states, focus ring, bag cell) in assets/ledger/ui/, each listed with its zip path and sha256 in assets/ledger/ui/SOURCES.json; rain and rain-splash particle sprites (FX/Particle/Rain.png, RainOnFloor.png) and a fog overlay (FX/Environment/Fog.png) in assets/ledger/fx/, each listed with its zip path and sha256 in assets/ledger/fx/SOURCES.json; 11 emote bubbles (Ui/Emote) in assets/ledger/emotes/, 3 voice clips used as typing blips (Audio/Sounds/Voice, listed in assets/ledger/audio/SOURCES.json) and 13 keyboard key pictures (Ui/Input/Keyboard) in assets/ledger/ui/keys/, each listed with its zip path and sha256 in the SOURCES.json of its folder",
+      "attribution": "Ninja Adventure Asset Pack by Pixel-boy and AAA (CC0, attribution appreciated).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "npc-base-core-1.5b-v0.3 (case model base, our fine-tune of Qwen2.5-1.5B)",
+      "source_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B",
+      "pinned_version_or_commit": "npc-base-core-1.5b-v0.3-q4_k_m.gguf, sha256 358d632be9a6e449424e413856063a7c127054bb36164c4a87ff131daa31573f, derived from Qwen/Qwen2.5-1.5B (upstream revision used is not recorded; 8faed761d45a263340a0528343f099c05c9a4323 is the revision of the archived license)",
+      "license_id": "Apache-2.0",
+      "license_file_path": "reports/phase7/p7w/licenses/Qwen2.5-1.5B_LICENSE.txt (LICENSE from https://huggingface.co/Qwen/Qwen2.5-1.5B)",
+      "license_file_sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+      "usage": "Case model: with the v2.4 adapter it picks each villager's next action from a closed list. Ships in the .dmg.",
+      "attribution": "This model is a modified version of Qwen/Qwen2.5-1.5B by the Qwen team, Alibaba Cloud (Apache License 2.0). Changes by TriplePass Labs: full-weight supervised fine-tuning and DPO on synthetic NPC dialogue, conversion to GGUF and Q4_K_M quantization.",
+      "copyleft_flag": null
+    },
+    {
+      "name": "candidate_v24_all5 (villager adapter v2.4, our LoRA)",
+      "source_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B",
+      "pinned_version_or_commit": "candidate_v24_all5.lora.gguf, sha256 0ebe5398a9007cb15d5017ad425bea84336c7a2585a11c48a9bc5ebb3d0227ef, LoRA on npc-base-core-1.5b-v0.3",
+      "license_id": "Apache-2.0",
+      "license_file_path": "reports/phase7/p7w/licenses/Qwen2.5-1.5B_LICENSE.txt (adapter follows its base license; owner decision 2026-12-01). Teacher licenses: reports/phase7/p7w/licenses/GLM-5.3_LICENSE.txt, DeepSeek-V4-Pro-0813_LICENSE.txt, Qwen2.5-7B-Instruct_LICENSE.txt",
+      "license_file_sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+      "usage": "Shared villager adapter, loaded once at scale 1.0, used for action picks only. Ships in the .dmg. Part of its training data was written by GLM-5.3 and DeepSeek V4 Pro.",
+      "attribution": "Villager adapter v2.4 by TriplePass Labs (Apache License 2.0). Training data includes text written by GLM-5.3 (Z.ai, GLM-5.3 License), DeepSeek V4 Pro (DeepSeek, MIT) and Qwen2.5-7B-Instruct (Qwen team, Alibaba Cloud, Apache-2.0).",
+      "copyleft_flag": null
+    },
+    {
+      "name": "Qwen3-4B-Instruct-2507 (small-talk model)",
+      "source_url": "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen3-4B-Instruct-2507-Q8_0.gguf",
+      "pinned_version_or_commit": "Qwen3-4B-Instruct-2507-Q8_0.gguf (unsloth GGUF of Qwen/Qwen3-4B-Instruct-2507), sha256 391c1e410fd9f4cf2de2b510273b56a84c19ce18f4fa3bfb3774031dac4ef068, shipped as models/smalltalk-qwen3-4b-instruct-2507-q8_0.gguf",
+      "license_id": "Apache-2.0",
+      "license_file_path": "licenses/third_party/qwen3_4b_instruct_2507_LICENSE.txt (LICENSE from https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507)",
+      "license_file_sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+      "usage": "Villager small talk in the talk panel: a second language model run in-process by llama.cpp next to the case model. Not in the .dmg: the game asks the player, then downloads it once on first run from a pinned Hugging Face revision and checks the sha256. Small talk stays off until the file is verified. A backup copy is on our GitHub release, in parts under 2 GiB. The guard checks every line it says.",
+      "attribution": "Qwen3-4B-Instruct-2507 (c) 2024 Alibaba Cloud, Qwen team (Apache License 2.0). GGUF Q8_0 quantization by unsloth, unmodified.",
+      "copyleft_flag": null
+    }
+  ],
+  "apple_cider_removed": "Removed assets/music/Apple Cider.mp3 (no standalone license file) and redirected any reference to assets/music/the_fun_run.mp3 (Zane Little Music, OGA CC0 verified)."
+}
